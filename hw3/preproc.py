@@ -45,7 +45,7 @@ def evaluate(name, y_true, y_pred, results):
     print(f"Falsos positivos (Ruim previsto Bom): {fp} | Falsos negativos (Bom previsto Ruim): {fn}")
 
 
-# Validação cruzada (do zero)
+# Validação cruzada 
 def cross_val_accuracy(fit, predict, X, y, k=5, seed=SEED):
     """Acurácia média em k-fold. `fit(X, y)` devolve o modelo; `predict(modelo, X)` devolve as classes."""
     idx = np.random.RandomState(seed).permutation(len(y))
